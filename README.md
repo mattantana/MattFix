@@ -1,6 +1,6 @@
 # MattFix
 
-Aplicativo Android pessoal para baixar áudio em MP3 e vídeo em MP4 a partir de um link, usando o yt-dlp embutido no aparelho.
+Aplicativo Android pessoal para baixar áudio em MP3 e vídeo em MP4 a partir de um link, usando o yt-dlp embutido no apk.
 
 O MattFix nasceu de um script próprio para Termux e virou um app Android para não depender do terminal no uso diário.
 
