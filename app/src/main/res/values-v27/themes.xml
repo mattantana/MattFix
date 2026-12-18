@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MattFix" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/mattfix_background</item>
+        <item name="android:statusBarColor">@color/mattfix_background</item>
+        <item name="android:navigationBarColor">@color/mattfix_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">@color/mattfix_primary</item>
+        <item name="android:textColorPrimary">@color/mattfix_text</item>
+        <item name="android:textColorSecondary">@color/mattfix_muted</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mattfix_primary">#067647</color>
+    <color name="mattfix_primary_dark">#064E35</color>
+    <color name="mattfix_primary_pressed">#055C39</color>
+    <color name="mattfix_primary_soft">#E4F3EA</color>
+    <color name="mattfix_background">#F4F7F4</color>
+    <color name="mattfix_card">#FFFFFF</color>
+    <color name="mattfix_input">#F8FAF8</color>
+    <color name="mattfix_text">#17211C</color>
+    <color name="mattfix_muted">#5F7166</color>
+    <color name="mattfix_border">#DCE6DE</color>
+    <color name="mattfix_error">#B3261E</color>
+    <color name="mattfix_warning">#9A6700</color>
+</resources>
