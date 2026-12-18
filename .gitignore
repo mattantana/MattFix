@@ -1,0 +1,24 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+local.properties
+
+# Assinatura e segredos: nunca enviar ao GitHub
+keystore/
+*.keystore
+*.jks
+*.p12
+.env
+.env.*
+
+# APKs e pacotes gerados
+*.apk
+*.aab
+releases/
